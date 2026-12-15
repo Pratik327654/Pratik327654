@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 146" width="1000" height="146">
+ <defs><radialGradient id="g" cx=".81" cy=".45" r=".74"><stop stop-color="#252362"/><stop offset=".46" stop-color="#101939"/><stop offset="1" stop-color="#050916"/></radialGradient><linearGradient id="l"><stop stop-color="#50eaff"/><stop offset=".55" stop-color="#477fff"/><stop offset="1" stop-color="#c277ff"/></linearGradient></defs>
+ <rect x="1" y="1" width="998" height="144" rx="24" fill="url(#g)" stroke="#344369"/>
+ <g font-family="Arial, sans-serif" fill="#f6f9ff"><text x="44" y="49" font-family="monospace" letter-spacing="2" font-size="19" fill="#72aaff">03   /   IMPLEMENTATIONS</text>
+ <text x="41" y="108" font-weight="700" font-size="40">AI Engineering Practicals</text></g><path d="M808 42l-37 31 37 31m87-62 37 31-37 31m-26-74-33 86" stroke="url(#l)" stroke-width="9" stroke-linecap="round" fill="none"/></svg>
