@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 144" width="960" height="144" font-family="Arial,sans-serif">
+ <defs><radialGradient id="bg" cx="85%" cy="47%" r="72%"><stop stop-color="#77baff" stop-opacity=".20"/><stop offset="1" stop-color="#0a1123" stop-opacity="0"/></radialGradient></defs>
+ <rect width="960" height="144" rx="20" fill="#091022"/><rect width="960" height="144" rx="20" fill="url(#bg)"/>
+ <text x="34" y="47" font-size="20" letter-spacing="2" fill="#77baff" font-weight="bold">03   /   WORKFLOW AUTOMATION</text>
+ <text x="32" y="105" font-size="37" font-weight="bold" fill="#f5f9ff">Intelligent IT Service Desk Agent</text>
+ <g stroke="#77baff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M734 72H884M800 72q30 0 30-24t30-24h23M800 72q30 0 30 24t30 24h23"/><rect x="687" y="53" width="55" height="38" rx="6" fill="#122144"/><path d="M690 56l25 19 24-19"/><path d="M795 52l20 20-20 20-20-20z" fill="#122144"/><circle cx="892" cy="24" r="9"/><circle cx="892" cy="72" r="9"/><circle cx="892" cy="120" r="9"/></g></svg>
